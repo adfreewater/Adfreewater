@@ -8,7 +8,9 @@
 <title>AdFreeWater | Advertising That Gives Back</title>
 
 <meta name="description" content="AdFreeWater provides free branded drinking water through targeted advertising campaigns at events, exhibitions, corporate gatherings and high-footfall locations across Mumbai.">
+
 <meta name="keywords" content="AdFreeWater, water bottle advertising, branded water bottles, free drinking water, event advertising, experiential marketing, Mumbai advertising">
+
 <meta name="author" content="AdFreeWater">
 <meta name="theme-color" content="#0875df">
 
@@ -1042,90 +1044,46 @@ textarea:focus-visible {
         padding: 11px 5px;
     }
 
-    /* MOBILE HERO: TEXT LEFT, LOGO RIGHT */
-
     .hero {
-        padding: 48px 0;
+        padding: 55px 0;
         min-height: auto;
     }
 
     .hero-grid {
-        grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
-        gap: 12px;
-        align-items: center;
-    }
-
-    .hero-grid > div:first-child {
-        min-width: 0;
-    }
-
-    .hero .label {
-        font-size: 9px;
-        padding: 6px 9px;
-        letter-spacing: 0.6px;
-        margin-bottom: 16px;
+        grid-template-columns: 1fr;
+        gap: 30px;
     }
 
     .hero h1 {
-        font-size: clamp(27px, 7vw, 42px);
-        letter-spacing: -1.5px;
-        line-height: 1.04;
-        margin-bottom: 14px;
+        font-size: clamp(42px, 9vw, 54px);
+        letter-spacing: -2px;
     }
 
     .hero p {
-        font-size: 12px;
-        line-height: 1.55;
-        margin-bottom: 16px;
-    }
-
-    .hero-buttons {
-        flex-direction: column;
-        align-items: flex-start;
-        gap: 9px;
-    }
-
-    .hero-buttons .btn {
-        padding: 10px 13px;
-        font-size: 10px;
-        white-space: normal;
-        text-align: center;
-    }
-
-    .hero-checks {
-        display: flex;
-        flex-direction: column;
-        gap: 5px;
-        margin-top: 15px;
-        font-size: 10px;
-    }
-
-    .hero-checks span {
-        font-size: 10px;
+        font-size: 15px;
     }
 
     .hero-visual {
-        min-height: 0;
-        width: 100%;
-        gap: 10px;
-        padding: 0;
-        justify-content: center;
+        min-height: 280px;
+        gap: 15px;
     }
 
     .hero-logo {
-        width: 100%;
-        max-width: 190px;
-        height: auto;
+        width: 270px;
     }
 
     .hero-card {
-        width: 100%;
-        max-width: 190px;
-        padding: 9px 8px;
-        border-radius: 10px;
-        font-size: 10px;
-        line-height: 1.4;
+        font-size: 12px;
+        padding: 13px 16px;
         white-space: normal;
+    }
+
+    .hero-checks {
+        gap: 10px 18px;
+    }
+
+    .hero-checks span {
+        font-size: 12px;
     }
 
     .section-heading h2,
@@ -1228,11 +1186,9 @@ textarea:focus-visible {
         padding: 24px 18px;
     }
 
-    /* MOBILE FOOTER */
-
     .footer-main {
         grid-template-columns: 1fr 1fr;
-        gap: 32px 18px;
+        gap: 35px 20px;
     }
 
     .footer-brand,
@@ -1240,35 +1196,9 @@ textarea:focus-visible {
         grid-column: 1 / -1;
     }
 
-    .footer-brand {
-        padding-bottom: 10px;
-        border-bottom: 1px solid rgba(255,255,255,0.10);
-    }
-
-    .footer-column h3 {
-        margin-bottom: 14px;
-    }
-
-    .footer-column > a,
-    .footer-column > span {
-        overflow-wrap: anywhere;
-        line-height: 1.5;
-    }
-
-    .footer-cta {
-        padding: 22px;
-    }
-
     .footer-bottom {
         flex-direction: column;
         align-items: flex-start;
-        gap: 15px;
-        line-height: 1.6;
-    }
-
-    .footer-bottom-links {
-        flex-wrap: wrap;
-        gap: 15px;
     }
 }
 
@@ -1292,47 +1222,8 @@ textarea:focus-visible {
         font-size: 10px;
     }
 
-    /* Keep hero in two columns on small phones too */
-
-    .hero {
-        padding: 38px 0;
-    }
-
-    .hero-grid {
-        grid-template-columns: minmax(0, 1.12fr) minmax(0, 0.88fr);
-        gap: 8px;
-    }
-
     .hero h1 {
-        font-size: clamp(26px, 7.5vw, 36px);
-    }
-
-    .hero p {
-        font-size: 11px;
-    }
-
-    .hero .label {
-        font-size: 8px;
-        letter-spacing: 0.3px;
-    }
-
-    .hero-logo {
-        max-width: 155px;
-    }
-
-    .hero-card {
-        max-width: 155px;
-        font-size: 9px;
-        padding: 8px 6px;
-    }
-
-    .hero-buttons .btn {
-        font-size: 9px;
-        padding: 9px 10px;
-    }
-
-    .hero-checks span {
-        font-size: 9px;
+        font-size: 42px;
     }
 
     .section-heading h2,
@@ -1345,26 +1236,18 @@ textarea:focus-visible {
     }
 
     .footer-main {
-        grid-template-columns: 1fr 1fr;
-        gap: 28px 15px;
+        grid-template-columns: 1fr;
+        gap: 30px;
     }
 
     .footer-brand,
     .footer-cta {
-        grid-column: 1 / -1;
-    }
-
-    .footer-column h3 {
-        font-size: 14px;
-    }
-
-    .footer-column > a,
-    .footer-column > span {
-        font-size: 12px;
+        grid-column: auto;
     }
 
     .footer-bottom-links {
-        gap: 12px;
+        flex-direction: column;
+        gap: 8px;
     }
 
     .whatsapp-float {
@@ -1372,42 +1255,6 @@ textarea:focus-visible {
         height: 52px;
         right: 15px;
         bottom: 15px;
-    }
-}
-
-/* VERY SMALL PHONES */
-
-@media (max-width: 360px) {
-
-    .hero-grid {
-        grid-template-columns: minmax(0, 1fr) minmax(0, 0.82fr);
-        gap: 6px;
-    }
-
-    .hero h1 {
-        font-size: 25px;
-    }
-
-    .hero p {
-        font-size: 10px;
-    }
-
-    .hero-logo {
-        max-width: 130px;
-    }
-
-    .hero-card {
-        font-size: 8px;
-    }
-
-    .hero-buttons .btn {
-        font-size: 8px;
-        padding: 8px;
-    }
-
-    .nav-inner > .btn {
-        font-size: 9px;
-        padding: 8px 9px;
     }
 }
 
@@ -1428,7 +1275,9 @@ textarea:focus-visible {
 
 <body>
 
-<!-- NAVIGATION -->
+<!-- =========================
+     NAVIGATION
+========================= -->
 
 <nav aria-label="Main navigation">
     <div class="nav-inner">
@@ -1460,12 +1309,16 @@ textarea:focus-visible {
     </div>
 </nav>
 
-<!-- HERO -->
+<!-- =========================
+     HERO
+========================= -->
 
 <section class="hero">
+
     <div class="container hero-grid">
 
         <div>
+
             <div class="label">
                 ADVERTISING THAT GIVES BACK
             </div>
@@ -1483,6 +1336,7 @@ textarea:focus-visible {
             </p>
 
             <div class="hero-buttons">
+
                 <a href="#enquiry" class="btn btn-primary">
                     Advertise With Us →
                 </a>
@@ -1490,6 +1344,7 @@ textarea:focus-visible {
                 <a href="#events" class="btn btn-outline">
                     Partner for Your Event
                 </a>
+
             </div>
 
             <div class="hero-checks">
@@ -1497,9 +1352,11 @@ textarea:focus-visible {
                 <span>Brand visibility</span>
                 <span>Targeted distribution</span>
             </div>
+
         </div>
 
         <div class="hero-visual">
+
             <img
                 src="Adfreewater_Logo Without Background.png"
                 alt="AdFreeWater logo"
@@ -1509,23 +1366,34 @@ textarea:focus-visible {
             <div class="hero-card">
                 Clean water • Smart advertising • Positive impact
             </div>
+
         </div>
 
     </div>
+
 </section>
 
-<!-- HOW IT WORKS -->
+<!-- =========================
+     HOW IT WORKS
+========================= -->
 
 <section class="how" id="how">
+
     <div class="container">
 
         <div class="section-heading">
-            <div class="section-label">SIMPLE MODEL. REAL REACH.</div>
+
+            <div class="section-label">
+                SIMPLE MODEL. REAL REACH.
+            </div>
+
             <h2>How AdFreeWater works</h2>
+
             <p>
                 We connect brands with people through something everyone
                 needs: clean drinking water.
             </p>
+
         </div>
 
         <div class="steps">
@@ -1567,12 +1435,17 @@ textarea:focus-visible {
             </div>
 
         </div>
+
     </div>
+
 </section>
 
-<!-- FOR BRANDS -->
+<!-- =========================
+     FOR BRANDS
+========================= -->
 
 <section class="brand-section" id="brands">
+
     <div class="container split">
 
         <div class="split-image">
@@ -1582,6 +1455,7 @@ textarea:focus-visible {
         </div>
 
         <div class="split-content">
+
             <div class="section-label">FOR BRANDS</div>
 
             <h2>
@@ -1594,39 +1468,52 @@ textarea:focus-visible {
             </p>
 
             <ul class="bullet-list">
+
                 <li>
                     <strong>High visibility:</strong>
                     Branded bottles create physical brand exposure.
                 </li>
+
                 <li>
                     <strong>Targeted marketing:</strong>
                     Choose locations and events aligned with your audience.
                 </li>
+
                 <li>
                     <strong>Positive association:</strong>
                     Your brand helps provide something people need.
                 </li>
+
                 <li>
                     <strong>Campaign content:</strong>
                     Distribution photos and videos can support your marketing.
                 </li>
+
             </ul>
 
             <a href="#enquiry" class="btn btn-primary">
                 Plan a Brand Campaign →
             </a>
+
         </div>
 
     </div>
+
 </section>
 
-<!-- FOR EVENTS -->
+<!-- =========================
+     FOR EVENTS
+========================= -->
 
 <section class="event-section" id="events">
+
     <div class="container split">
 
         <div class="split-content">
-            <div class="section-label">FOR EVENT ORGANIZERS</div>
+
+            <div class="section-label">
+                FOR EVENT ORGANIZERS
+            </div>
 
             <h2>
                 Serve your attendees more. At no extra cost.
@@ -1639,23 +1526,28 @@ textarea:focus-visible {
             </p>
 
             <ul class="check-list">
+
                 <li>
                     <strong>Free water for attendees</strong>
                     — a practical benefit people appreciate.
                 </li>
+
                 <li>
                     <strong>We handle the campaign</strong>
                     — supply, logistics, staff and distribution planning.
                 </li>
+
                 <li>
                     <strong>Positive event experience</strong>
                     — hydration adds comfort and goodwill.
                 </li>
+
             </ul>
 
             <a href="#enquiry" class="btn btn-primary">
                 Partner for an Event →
             </a>
+
         </div>
 
         <div class="split-image">
@@ -1665,20 +1557,28 @@ textarea:focus-visible {
         </div>
 
     </div>
+
 </section>
 
-<!-- IMPACT -->
+<!-- =========================
+     IMPACT
+========================= -->
 
 <section class="impact" id="impact">
+
     <div class="container">
 
         <div class="section-heading">
+
             <div class="section-label">WHY IT MATTERS</div>
+
             <h2>More than advertising.</h2>
+
             <p>
                 Every campaign is designed to connect commercial visibility
                 with a useful consumer experience and positive community impact.
             </p>
+
         </div>
 
         <div class="cards">
@@ -1710,21 +1610,30 @@ textarea:focus-visible {
             </div>
 
         </div>
+
     </div>
+
 </section>
 
-<!-- WHY ADFREEWATER -->
+<!-- =========================
+     WHY ADFREEWATER
+========================= -->
 
 <section class="why-section">
+
     <div class="container">
 
         <div class="section-heading">
+
             <div class="section-label">THE ADFREEWATER ADVANTAGE</div>
+
             <h2>A different way to connect with consumers.</h2>
+
             <p>
                 Turn a daily essential into an opportunity for meaningful
                 brand engagement.
             </p>
+
         </div>
 
         <div class="why-grid">
@@ -1778,23 +1687,33 @@ textarea:focus-visible {
             </div>
 
         </div>
+
     </div>
+
 </section>
 
-<!-- CAMPAIGN GALLERY -->
+<!-- =========================
+     CAMPAIGN GALLERY
+========================= -->
 
 <section class="campaign">
+
     <div class="container">
 
         <div class="section-heading">
+
             <div class="section-label">SEE THE IDEA</div>
+
             <h2>From bottle to real-world campaign.</h2>
+
             <p>
                 Brand it. Distribute it. Let people experience it.
             </p>
+
         </div>
 
         <div class="campaign-boxes">
+
             <div class="campaign-box">
                 <img src="event-1.jpeg"
                      alt="AdFreeWater campaign photograph one"
@@ -1806,23 +1725,32 @@ textarea:focus-visible {
                      alt="AdFreeWater campaign photograph two"
                      loading="lazy">
             </div>
+
         </div>
 
     </div>
+
 </section>
 
-<!-- FAQ -->
+<!-- =========================
+     FAQ
+========================= -->
 
 <section class="faq" id="faq">
+
     <div class="container">
 
         <div class="section-heading">
+
             <div class="section-label">FREQUENTLY ASKED QUESTIONS</div>
+
             <h2>Everything you need to know.</h2>
+
             <p>
                 A few answers to help brands and event organizers
                 understand the AdFreeWater model.
             </p>
+
         </div>
 
         <div class="faq-container">
@@ -1923,22 +1851,35 @@ textarea:focus-visible {
             </details>
 
         </div>
+
     </div>
+
 </section>
 
-<!-- CTA -->
+<!-- =========================
+     CTA
+========================= -->
 
 <section class="cta">
+
     <div class="container cta-inner">
 
         <div>
-            <div class="section-label">READY TO MAKE AN IMPACT?</div>
-            <h2>Let's put your brand in their hands.</h2>
+
+            <div class="section-label">
+                READY TO MAKE AN IMPACT?
+            </div>
+
+            <h2>
+                Let's put your brand in their hands.
+            </h2>
+
             <p>
                 Tell us your audience, campaign size and location.
                 We'll help build a branded hydration campaign around
                 your objective.
             </p>
+
         </div>
 
         <a href="#enquiry" class="btn btn-white">
@@ -1946,24 +1887,33 @@ textarea:focus-visible {
         </a>
 
     </div>
+
 </section>
 
-<!-- CONTACT -->
+<!-- =========================
+     CONTACT
+========================= -->
 
 <section class="contact" id="contact">
+
     <div class="container">
 
         <div class="section-heading">
+
             <div class="section-label">LET'S TALK</div>
+
             <h2>Build your next campaign with AdFreeWater.</h2>
+
             <p>
                 Brands, event organizers and partners can reach us directly.
             </p>
+
         </div>
 
         <div class="contact-grid">
 
             <div class="contact-card">
+
                 <h3>Contact AdFreeWater</h3>
 
                 <div class="contact-item">
@@ -1991,9 +1941,11 @@ textarea:focus-visible {
                     <strong>Serving</strong>
                     <span>Mumbai, Navi Mumbai and Thane.</span>
                 </div>
+
             </div>
 
             <div class="contact-card">
+
                 <h3>What should you send us?</h3>
 
                 <p style="color:#587391; margin-bottom:15px;">
@@ -2008,6 +1960,7 @@ textarea:focus-visible {
                 </ol>
 
                 <div style="margin-top:20px;display:flex;gap:12px;flex-wrap:wrap;">
+
                     <a href="mailto:adfreewater100@gmail.com"
                        class="btn btn-primary">
                         Email Us →
@@ -2019,25 +1972,36 @@ textarea:focus-visible {
                        class="btn btn-outline">
                         WhatsApp →
                     </a>
+
                 </div>
+
             </div>
 
         </div>
+
     </div>
+
 </section>
 
-<!-- ENQUIRY FORM -->
+<!-- =========================
+     ENQUIRY FORM
+========================= -->
 
 <section class="enquiry-section" id="enquiry">
+
     <div class="container">
 
         <div class="section-heading">
+
             <div class="section-label">START YOUR CAMPAIGN</div>
+
             <h2>Let's discuss your requirements.</h2>
+
             <p>
                 Share a few details and connect with our team
                 directly through WhatsApp.
             </p>
+
         </div>
 
         <div class="enquiry-card">
@@ -2048,25 +2012,36 @@ textarea:focus-visible {
 
                     <div class="form-group">
                         <label for="company">Company / Brand Name *</label>
-                        <input type="text" id="company" name="company"
-                               placeholder="Enter company name" required>
+                        <input type="text"
+                               id="company"
+                               name="company"
+                               placeholder="Enter company name"
+                               required>
                     </div>
 
                     <div class="form-group">
                         <label for="person">Contact Person *</label>
-                        <input type="text" id="person" name="person"
-                               placeholder="Your full name" required>
+                        <input type="text"
+                               id="person"
+                               name="person"
+                               placeholder="Your full name"
+                               required>
                     </div>
 
                     <div class="form-group">
                         <label for="phone">Phone Number *</label>
-                        <input type="tel" id="phone" name="phone"
-                               placeholder="Your contact number" required>
+                        <input type="tel"
+                               id="phone"
+                               name="phone"
+                               placeholder="Your contact number"
+                               required>
                     </div>
 
                     <div class="form-group">
                         <label for="email">Business Email</label>
-                        <input type="email" id="email" name="email"
+                        <input type="email"
+                               id="email"
+                               name="email"
                                placeholder="name@company.com">
                     </div>
 
@@ -2099,18 +2074,24 @@ textarea:focus-visible {
 
                     <div class="form-group">
                         <label for="location">Campaign Location *</label>
-                        <input type="text" id="location" name="location"
-                               placeholder="Mumbai / Navi Mumbai / Thane" required>
+                        <input type="text"
+                               id="location"
+                               name="location"
+                               placeholder="Mumbai / Navi Mumbai / Thane"
+                               required>
                     </div>
 
                     <div class="form-group">
                         <label for="date">Expected Campaign Date</label>
-                        <input type="date" id="date" name="date">
+                        <input type="date"
+                               id="date"
+                               name="date">
                     </div>
 
                     <div class="form-group full">
                         <label for="message">Tell us about your campaign</label>
-                        <textarea id="message" name="message"
+                        <textarea id="message"
+                                  name="message"
                                   placeholder="Share your event details, target audience or campaign requirements..."></textarea>
                     </div>
 
@@ -2132,13 +2113,19 @@ textarea:focus-visible {
                 </div>
 
             </form>
+
         </div>
+
     </div>
+
 </section>
 
-<!-- FOOTER -->
+<!-- =========================
+     FOOTER
+========================= -->
 
 <footer>
+
     <div class="container footer-main">
 
         <div class="footer-column footer-brand">
@@ -2152,9 +2139,11 @@ textarea:focus-visible {
             </p>
 
             <div class="footer-social">
+
                 <strong>Follow Us</strong>
 
                 <div class="social-links">
+
                     <a href="https://www.linkedin.com/in/siddharth-adfreewater"
                        target="_blank"
                        rel="noopener noreferrer">
@@ -2166,38 +2155,52 @@ textarea:focus-visible {
                        rel="noopener noreferrer">
                         Instagram
                     </a>
+
                 </div>
+
             </div>
 
         </div>
 
         <div class="footer-column">
+
             <h3>Quick Links</h3>
+
             <a href="#how">How It Works</a>
             <a href="#brands">For Brands</a>
             <a href="#events">For Events</a>
             <a href="#impact">Our Impact</a>
             <a href="#faq">FAQs</a>
             <a href="#contact">Contact</a>
+
         </div>
 
         <div class="footer-column">
+
             <h3>Get in Touch</h3>
+
             <a href="tel:+918356931709">+91 83569 31709</a>
+
             <a href="mailto:adfreewater100@gmail.com">
                 adfreewater100@gmail.com
             </a>
+
             <span>Mumbai, India</span>
+
         </div>
 
         <div class="footer-column footer-cta">
+
             <h3>Want your brand on the next bottle?</h3>
+
             <p>
                 Turn everyday hydration into meaningful brand visibility.
             </p>
+
             <a href="#enquiry" class="footer-button">
                 Partner With Us →
             </a>
+
         </div>
 
     </div>
@@ -2220,6 +2223,7 @@ textarea:focus-visible {
         </div>
 
     </div>
+
 </footer>
 
 <!-- FLOATING WHATSAPP -->
@@ -2232,7 +2236,9 @@ textarea:focus-visible {
     ☎
 </a>
 
-<!-- JAVASCRIPT -->
+<!-- =========================
+     JAVASCRIPT
+========================= -->
 
 <script>
 
@@ -2246,7 +2252,6 @@ menuToggle.addEventListener("click", function() {
     const isOpen = navLinks.classList.toggle("active");
 
     menuToggle.setAttribute("aria-expanded", isOpen);
-
     menuToggle.setAttribute(
         "aria-label",
         isOpen ? "Close navigation menu" : "Open navigation menu"
