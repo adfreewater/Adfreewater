@@ -403,14 +403,19 @@ nav {
 
 .check-list li {
     margin: 15px 0;
+    padding-left: 28px;
+    position: relative;
     color: #17324d;
+    line-height: 1.6;
 }
 
 .check-list li::before {
     content: "✓";
     color: #0875df;
     font-weight: 800;
-    margin-right: 12px;
+    position: absolute;
+    left: 0;
+    top: 0;
 }
 
 .event-section .split-image {
